@@ -1,5 +1,5 @@
 import React from "react";
-import BiryaniImg1 from "../../assets/biryani3.png";
+import food from "../../assets/food.png";
 import BiryaniImg2 from "../../assets/biryani5.png";
 import BiryaniImg3 from "../../assets/biryani2.png";
 import Vector from "../../assets/vector3.png";
@@ -7,7 +7,7 @@ import Vector from "../../assets/vector3.png";
 const ImageList = [
   {
     id: 1,
-    img: BiryaniImg1,
+    img: food,
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ const ImageList = [
 ];
 
 const Hero = () => {
-  const [imageId, setImageId] = React.useState(BiryaniImg1);
+  const [imageId, setImageId] = React.useState(food);
 
   const bgImage = {
     backgroundImage: `url(${Vector})`,
@@ -49,7 +49,7 @@ const Hero = () => {
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold">
                 Welcome{" "}
                 <span class="bg-clip-text text-transparent bg-gradient-to-b from-primary to-secondary">
-                  Foodie
+                  Eat&Take
                 </span>{" "}
                 Zone
               </h1>
@@ -85,7 +85,7 @@ const Hero = () => {
                     onClick={() => {
                       setImageId(
                         item.id === 1
-                          ? BiryaniImg1
+                          ? food
                           : item.id === 2
                           ? BiryaniImg2
                           : BiryaniImg3

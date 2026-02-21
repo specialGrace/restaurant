@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 # 🍽️ Restaurant – Official Website
 
-A modern, responsive, and visually appealing website for food restaurant, built to showcase our delicious menu, warm atmosphere, easy online reservations, and contact details.
+A modern, responsive, and visually appealing website for Eat&Take restaurant, built to showcase our delicious menu, warm atmosphere, easy online reservations, and contact details.
 
 Live Demo: **https://github.com/specialGrace/restaurant.git** 
 
@@ -20,10 +20,8 @@ Live Demo: **https://github.com/specialGrace/restaurant.git**
 
 ## 🖥️ Technologies Used
 
-- HTML5
 - CSS3, Tailwind CSS
-- React (Vanilla JS or with libraries like AOS for animations)
-  - Bootstrap 5 (for responsive layout)
+- Vite
   - Font Awesome / Google Fonts
   - Google Maps API (for location embed)
 
