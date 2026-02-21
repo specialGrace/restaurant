@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🍽️ Restaurant – Official Website
 
 A modern, responsive, and visually appealing website for food restaurant, built to showcase our delicious menu, warm atmosphere, easy online reservations, and contact details.
@@ -33,3 +34,7 @@ Live Demo: **https://github.com/specialGrace/restaurant.git**
    ```bash
    git clone https://github.com/specialGrace/restaurant.git
    cd restaurant
+=======
+# restaurant
+Responsive restaurant website project showcasing dynamic menu, booking form, and elegant UI, built as a personal web development project
+>>>>>>> 2c60113e67157ed2a30ebf071a7ce974ec2d4e60
