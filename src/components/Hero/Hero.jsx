@@ -1,13 +1,16 @@
 import React from "react";
 import food from "../../assets/food.png";
 import BiryaniImg2 from "../../assets/biryani5.png";
+import burger from "../../assets/burger.png";
+import rice from "../../assets/rice.png";
 import BiryaniImg3 from "../../assets/biryani2.png";
-import Vector from "../../assets/vector3.png";
+import Vector from "../../assets/vector3-rem.png";
 
 const ImageList = [
-  {
+
+   {
     id: 1,
-    img: food,
+    img: burger,
   },
   {
     id: 2,
@@ -15,7 +18,7 @@ const ImageList = [
   },
   {
     id: 3,
-    img: BiryaniImg3,
+    img: rice,
   },
 ];
 
@@ -85,10 +88,10 @@ const Hero = () => {
                     onClick={() => {
                       setImageId(
                         item.id === 1
-                          ? food
+                          ? burger
                           : item.id === 2
                           ? BiryaniImg2
-                          : BiryaniImg3
+                          : rice
                       );
                     }}
                     alt="biryani img"

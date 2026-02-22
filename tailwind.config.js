@@ -8,8 +8,10 @@ export default {
         sans: ["Poppins", "sans-serif"],
       },
       colors: {
-        primary: "#ffc001",
-        secondary: "#ff9c01",
+        // primary: "#ffc001",
+        // secondary: "#ff9c01",
+        primary: "#ff3c01",
+        secondary: "#ff5101",
         dark: "#1e1e1e",
         light: "#f5f5f5",
       },

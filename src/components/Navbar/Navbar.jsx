@@ -40,7 +40,7 @@ Eat&Take              </a>
                   <li key={menu.id}>
                     <a
                       href={menu.link}
-                      className="inline-block py-4 px-4 hover:text-yellow-500"
+                      className="inline-block py-4 px-4 hover:text-primary"
                     >
                       {menu.name}
                     </a>
