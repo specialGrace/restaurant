@@ -1,5 +1,5 @@
 import React from "react";
-import food from "../../assets/food.png";
+// import food from "../../assets/food.png";
 import BiryaniImg2 from "../../assets/biryani5.png";
 import burger from "../../assets/burger.png";
 import rice from "../../assets/rice.png";
@@ -23,7 +23,7 @@ const ImageList = [
 ];
 
 const Hero = () => {
-  const [imageId, setImageId] = React.useState(food);
+  const [imageId, setImageId] = React.useState(burger);
 
   const bgImage = {
     backgroundImage: `url(${Vector})`,

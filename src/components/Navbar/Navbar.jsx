@@ -27,9 +27,13 @@ const Navbar = () => {
         <div className="container py-3 sm:py-0">
           <div className="flex justify-between items-center">
             <div>
-              <a href="#" className="font-bold text-2xl sm:text-3xl flex gap-2">
-                <img src={Logo} alt="Logo" className="w-10" />
-Eat&Take              </a>
+              {/* <a href="#" className="font-bold text-2xl sm:text-3xl flex gap-2 items-center">
+                <img src={Logo} alt="Logo" className="w-20" />
+Eat&Take              </a> */}
+<a href="#" className="font-playfair font-bold text-2xl sm:text-3xl flex gap-2 items-center">
+  <img src={Logo} alt="Eat&Take Logo" className="w-16" />
+  <span className="text-red-500">Eat&Take</span>
+</a>
             </div>
             <div className="flex justify-between items-center gap-4">
               <div>
